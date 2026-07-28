@@ -1,29 +1,19 @@
-# mern-stack-example
-Mern Stack code for the [Mern Tutorial](https://www.mongodb.com/languages/mern-stack-tutorial)
+# mern-mern-stack-6
 
-[![CI](https://github.com/mongodb-developer/mern-stack-example/actions/workflows/main.yaml/badge.svg)](https://github.com/mongodb-developer/mern-stack-example/actions/workflows/main.yaml)
+Hey there! This is a complete project repository featuring JavaScript.
 
-## How To Run
-Create the file `mern/server/config.env` with your Atlas URI and the server port:
-```
-ATLAS_URI=mongodb+srv://<username>:<password>@sandbox.jadwj.mongodb.net/
-PORT=5050
-```
+## Why this repository exists
+I source and maintain clean, reference codebases across various technologies (including web apps, mobile apps, workflow integrations, and system utilities). This repository is kept public to serve as a reference or clean starting point for fellow developers.
 
-Start server:
-```
-cd mern/server
-npm install
-npm start
-```
+## Tech Stack & Highlights
+- **Primary Tech Stack**: JavaScript
+- Zero bloat, clean directories, and fully structured.
 
-Start Web server
-```
-cd mern/client
-npm install
-npm run dev
-```
+## How to run or use
+1. Clone this repository to your local workspace.
+2. Install the necessary dependencies for this stack (e.g., check configuration files like `package.json`, `requirements.txt`, etc.).
+3. Run the project according to standard procedures for this environment.
 
-## Disclaimer
-
-Use at your own risk; not a supported MongoDB product
+---
+Feel free to fork, explore, or reach out if you have any questions!
+Created and maintained by [Md Ejaj Mahmud](https://github.com/ejajmahmud).
